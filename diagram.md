@@ -3,22 +3,18 @@ classDiagram
 
 class Classifier {
     <<abstract>>
-    *train()*
     *predict()*
 }
 
 class AnotherClassifier {
-    +train()
     +predict()
 }
 
 class KNNClassifier {
-    +train()
     +predict()
 }
 
 class NNClassifier {
-    +train()
     +predict()
 }
 
